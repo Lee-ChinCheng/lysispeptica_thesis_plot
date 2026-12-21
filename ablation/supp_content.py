@@ -192,3 +192,30 @@ TABLE_S7 = {'cap': ('Supplementary Table S7. Paired bootstrap contrasts between 
                     'an asterisk marks an interval that excludes zero.'), 'rows': table_S7()}
 TABLE_S8 = {'cap': ('Supplementary Table S8. Worst-case performance across the two test sets '
                     '(the lower of the two values).'), 'rows': table_S8()}
+
+# full captions as printed in supplementary_1123.pdf, plus the panel sub-headers
+TABLE_S4_CAP = ('Supplementary Table S4. Subgroup-stratified performance of LysisPeptica on Test Set 1. '
+    '(A) Per-subgroup Matthews correlation coefficient (MCC) of the ensemble model with 95% '
+    'class-stratified bootstrap confidence intervals (B = 20,000), for three stratifications of '
+    'the test set: similarity-cluster size, the four concentration levels of Section 2.1, and '
+    'sequence length. Each block is followed by the average, the worst-subgroup value, the '
+    'head-tail gap and Jain\u2019s fairness index as defined by Xie et al. (Nucleic Acids Research '
+    '2026, 54, gkag822) (Equations 34-37). (B) Jain\u2019s fairness index for the ensemble and for '
+    'the four individual sub-models, with the aggregate MCC of each model for reference. Head and '
+    'tail subgroups are marked H and T. Subgroup sizes are small (n = 18-122), so the interval '
+    'estimates are wide and the comparison is exploratory rather than confirmatory. Full '
+    'definitions, including the two departures from the protocol that are described for the head '
+    'and tail sets, are given in Supplementary Note S1.')
+TABLE_S5_CAP = ('Supplementary Table S5. Dependence of Test Set 1 performance on sequence identity to the '
+    'training set. (A) Test Set 1 partitioned by the highest CD-HIT-2D identity at which a '
+    'training sequence is found, with per-band Matthews correlation coefficient (MCC), 95% '
+    'class-stratified bootstrap confidence intervals (B = 20,000), balanced accuracy and AUROC '
+    'for the ensemble model. (B) The same metrics after cumulatively discarding the test '
+    'sequences whose nearest training sequence exceeds the stated identity, with the independent '
+    'wet-lab Test Set 2 given for comparison. Band sizes are small (n = 29-64), so the interval '
+    'estimates are wide; the non-monotonic MCC of the 70-80% band is discussed in Supplementary '
+    'Note S2.')
+TABLE_S4A['panel'] = '(A) Per-subgroup performance of the ensemble model'
+TABLE_S4B['panel'] = '(B) Jain\u2019s fairness index by model'
+TABLE_S5A['panel'] = '(A) Test Set 1 partitioned by identity to the nearest training sequence'
+TABLE_S5B['panel'] = '(B) Performance after cumulatively excluding close analogs'

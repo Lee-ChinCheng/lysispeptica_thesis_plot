@@ -266,6 +266,13 @@ def emit_table(ins, item, widths, size=8, name=None):
     ins.para('')
 
 
+def emit_panel(ins, item, widths, size=8):
+    """a lettered panel of a multi-part table: sub-header + table"""
+    ins.para(item['panel'], style='Normal', bold=True, size=9.5)
+    ins.table(item['rows'], widths=widths, size=size)
+    ins.para('')
+
+
 W5 = [2.35, 1.1, 1.1, 1.1, 1.1]
 W3 = [2.9, 1.9, 1.9]
 W8 = [2.2, 0.8, 0.8, 0.95, 0.8, 0.8, 0.95]
@@ -298,15 +305,15 @@ def build():
 
     ins.para('')
     emit(ins, NOTE_S1)
-    emit_table(ins, S.TABLE_S4A, [1.3, 1.7, 0.4, 0.6, 0.6, 1.0, 0.75], size=7.5,
-               name='Supplementary Table S4 (A)')
-    emit_table(ins, S.TABLE_S4B, [2.1, 0.9, 0.9, 0.9, 0.9, 0.9], size=8,
-               name='Supplementary Table S4 (B)')
+    ins.para('')
+    ins.para(S.TABLE_S4_CAP, style='Caption', bold=True)
+    emit_panel(ins, S.TABLE_S4A, [1.3, 1.7, 0.4, 0.6, 0.6, 1.0, 0.75], size=7.5)
+    emit_panel(ins, S.TABLE_S4B, [2.1, 0.9, 0.9, 0.9, 0.9, 0.9], size=8)
     emit(ins, NOTE_S2)
-    emit_table(ins, S.TABLE_S5A, [1.85, 0.45, 0.65, 0.65, 1.1, 0.9, 0.7], size=8,
-               name='Supplementary Table S5 (A)')
-    emit_table(ins, S.TABLE_S5B, [2.2, 0.5, 0.8, 0.7, 1.1, 0.75], size=8,
-               name='Supplementary Table S5 (B)')
+    ins.para('')
+    ins.para(S.TABLE_S5_CAP, style='Caption', bold=True)
+    emit_panel(ins, S.TABLE_S5A, [1.85, 0.45, 0.65, 0.65, 1.1, 0.9, 0.7], size=8)
+    emit_panel(ins, S.TABLE_S5B, [2.2, 0.5, 0.8, 0.7, 1.1, 0.75], size=8)
     emit(ins, NOTE_S3)
     emit_table(ins, S.TABLE_S6, W5, size=7.5)
     emit_table(ins, S.TABLE_S7, W3, size=7.5)
