@@ -2,13 +2,36 @@
 Generating images for the LysisPeptica thesis, helping visualize concepts and results efficiently.
 
 ---
+### thesis Fig.1
+
 <p align="center">
-  <img src="./others/thesis_Fig-6.PNG " alt="thesis_Fig-6" width="878" height="500"/>
+  <img src="./others/thesis_Fig-1.PNG" alt="thesis_Fig-1" width="878" height="527"/>
+</p>
+
+* data preprocessing (applying CD-Hit 1D mode & 2D mode) 
+* img path: /others/thesis_Fig-1.PNG
+* plotted by ppt
+
+---
+### thesis Fig.6 (v1)
+<p align="center">
+  <img src="./others/thesis_Fig-6.PNG" alt="thesis_Fig-6" width="878" height="503"/>
 </p>
 
 * main flowchart of LysisPeptica ensemble model 
 * img path: /others/thesis_Fig-6.PNG
-* was plotted by ppt
+* plotted by Claude
+
+---
+### thesis Fig.6 (v2)
+<p align="center">
+  <img src="./others/thesis_Fig-6v2.PNG" alt="thesis_Fig-6v2" width="878" height="443"/>
+</p>
+
+* main flowchart of LysisPeptica ensemble model 
+* img path: /others/thesis_Fig-6v2.PNG
+* plotted by Claude
+
 
 ---
 <p align="center">
@@ -17,37 +40,35 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
 
 * overlapped ROC of two test sets 
 * img path: /test_set/ROC_plot/testsets_roc.png 
-* was plotted by /test_set/ens_plot.py
+* plotted by /test_set/ens_plot.py
 
 ---
 <p align="center">
   <img src="./t2_property/img_output/t2_ens.png" alt="t2_ens" width="550" height="454"/>
 </p>
 
-* test set 2 linegraph across different concentration level (1,2,4,8,16,32,64 繕M)
+* test set 2 linegraph across different concentration level (1,2,4,8,16,32,64 µM)
 * img path: /t2_property/img_output/t2_ens.png
-* was plotted by /t2_property/t2_linegraph.py
+* plotted by /t2_property/t2_linegraph.py
 
 ---
+### SHAP plots (thesis Fig.8)
+
+
 <p align="center">
-  <img src="./models/m1_791_836_cnn_zs_5544/shap_img/md1_t1.png" alt="md1_t1" width="450" height="358"/>
+  <img src="./xAI_shap/img_output/thesis_Fig-8.png" alt="thesis_Fig-8" width="450" height="731"/>
 </p>
 
-* SHAP value (feature importance analysis) of model 1 in test set 1
-* img path: /models/m1_791_836_cnn_zs_5544/shap_img/md1_t1.png
-* was plotted by /xAI_shap/modify_png.py
+* SHAP feature importance analysis of 4 sub-models in 2 test sets
+* img path: /xAI_shap/img_output/thesis_Fig-8.png
+* plotted by ppt
+
+
 
 ---
-<p align="center">
-  <img src="./models/m3_763_843_5950_3p1bn_ugml2std/shap_img/md3_t1.png" alt="md3_t1" width="450" height="360"/>
-</p>
+### SHAP plots (8 individuals)
 
-* SHAP value (feature importance analysis) of model 3 in test set 1
-* img path: /models/m3_763_843_5950_3p1bn_ugml2std/shap_img/md3_t1.png
-* was plotted by /xAI_shap/modify_png.py
 
----
-### Other SHAP plots
 
 * Image Path:<br>
 
@@ -63,10 +84,30 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
 * All 8 images were plotted by /xAI_shap/modify_png.py
 
 ---
+<p align="center">
+  <img src="./models/m1_791_836_cnn_zs_5544/shap_img/md1_t1.png" alt="md1_t1" width="450" height="358"/>
+</p>
+
+* SHAP analysis of model 1 in test set 1
+* img path: /models/m1_791_836_cnn_zs_5544/shap_img/md1_t1.png
+* plotted by /xAI_shap/modify_png.py
+
+---
+<p align="center">
+  <img src="./models/m3_763_843_5950_3p1bn_ugml2std/shap_img/md3_t1.png" alt="md3_t1" width="450" height="361"/>
+</p>
+
+* SHAP analysis of model 3 in test set 1
+* img path: /models/m3_763_843_5950_3p1bn_ugml2std/shap_img/md3_t1.png
+* plotted by /xAI_shap/modify_png.py
+
+
+
+---
 ### Model Architectures
 
 <p align="center">
-  <img src="./models/m1_791_836_cnn_zs_5544/structure_img/M1_structure.PNG" alt="M1_structure" width="350" height="390"/>
+  <img src="./models/m1_791_836_cnn_zs_5544/structure_img/M1_structure.PNG" alt="M1_structure" width="350" height="396"/>
 </p>
 
 * Model 1
@@ -82,7 +123,7 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
 * was plotted by ppt
 
 <p align="center">
-  <img src="./models/m3_763_843_5950_3p1bn_ugml2std/structure_img/M3_structure.PNG" alt="M3_structure" width="350" height="555"/>
+  <img src="./models/m3_763_843_5950_3p1bn_ugml2std/structure_img/M3_structure.PNG" alt="M3_structure" width="350" height="380"/>
 </p>
 
 * Model 3
@@ -103,7 +144,7 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
   <img src="./scatter/img_output/scatter_ugml.png" alt="scatter_ugml" width="480" height="374"/>
 </p>
 <p align="center">
-  <img src="./scatter/img_output/scatter_uM.png" alt="scatter_ugml" width="480" height="374"/>
+  <img src="./scatter/img_output/scatter_uM.png" alt="scatter_uM" width="480" height="374"/>
 </p>
 
 * Dataset distribution
@@ -116,10 +157,20 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
   <img src="./t2_correlation/img_output/t2_corr_504.png" alt="t2_corr_504" width="450" height="466"/>
 </p>
 
-* test set 2 predicted score(0~1) vs actual hemolysis% <br>
-(internal study, not in the thesis)
+* test set 2 predicted score(0~1) vs actual hemolysis%
 * img path: /t2_correlation/img_output/t2_corr_504.png
-* was plotted by /t2_correlation/corplot.py
+* plotted by /t2_correlation/corplot.py
+
+---
+### thesis Fig.S4
+
+<p align="center">
+  <img src="./others/thesis_Fig_S4.png" alt="thesis_Fig_S4" width="450" height="547"/>
+</p>
+
+* Concentration-dependent predictions for the Test Set 2 peptides and their relation to the corresponding wet-lab measurements
+* img path: /others/thesis_Fig_S4.png
+* plotted by Claude
 
 ---
 
