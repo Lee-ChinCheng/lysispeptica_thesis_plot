@@ -24,7 +24,7 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
 
 * Model 1
 * img path: /models/m1_791_836_cnn_zs_5544/structure_img/M1_structure.PNG
-* was plotted by ppt
+* plotted by ppt
 
 
 ---
@@ -37,7 +37,7 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
 
 * Model 2
 * img path: /models/m2_798_796_cnn2_zs_5545/structure_img/M2_structure.PNG
-* was plotted by ppt
+* plotted by ppt
 
 
 ---
@@ -50,7 +50,7 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
 
 * Model 3
 * img path: /models/m3_763_843_5950_3p1bn_ugml2std/structure_img/M3_structure.PNG
-* was plotted by ppt
+* plotted by ppt
 
 
 ---
@@ -88,6 +88,17 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
 
 * main flowchart of LysisPeptica ensemble model 
 * img path: /others/thesis_Fig-6.PNG
+* plotted by Claude
+
+
+---
+### thesis Fig.7
+<p align="center">
+  <img src="./others/thesis_Fig-7.png" alt="thesis_Fig-7" width="878" height="351"/>
+</p>
+
+* Performance comparison of LysisPeptica and existing prediction tools (HemoPI2, HemoDL, LinearAMP, ToxinPred3.0) on Test Set 1, AUROC and F1-score
+* img path: /others/thesis_Fig-7.png
 * plotted by Claude
 
 
