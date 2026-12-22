@@ -6,7 +6,7 @@ import numpy as np, pandas as pd
 from sklearn.metrics import (matthews_corrcoef, balanced_accuracy_score,
                              roc_auc_score, accuracy_score)
 
-ROOT = '/home/cclee/RDDL/lysispeptica_thesis_plot'
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # repository root, derived from this file's location
 HERE = os.path.dirname(os.path.abspath(__file__))
 B, RNG = 20000, np.random.default_rng(20261123)
 THS = [0.9, 0.8, 0.7, 0.6, 0.5]

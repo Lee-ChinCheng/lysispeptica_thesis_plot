@@ -12,7 +12,7 @@ Uncertainty:
 Paired bootstrap (same resampled indices for both arms) is used for all
 contrasts against the full four-model ensemble.
 """
-import json
+import json, os
 import numpy as np
 import pandas as pd
 from scipy.stats import rankdata
@@ -20,7 +20,7 @@ from sklearn.metrics import (roc_curve, auc, precision_recall_curve,
                              accuracy_score, recall_score, precision_score,
                              f1_score, matthews_corrcoef)
 
-ROOT = '/home/cclee/RDDL/lysispeptica_thesis_plot'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repository root, derived from this file's location
 OUT  = f'{ROOT}/ablation'
 B    = 20000
 SEED = 20261123

@@ -4,7 +4,7 @@ ablation tables computed by tierA_ablation.py.  Used to embed the items that the
 reply letters cite, so a reviewer does not have to switch documents."""
 import json, os
 
-ROOT = '/home/cclee/RDDL/lysispeptica_thesis_plot'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repository root, derived from this file's location
 DASH, MINUS = '–', '−'
 _R = json.load(open(f'{ROOT}/ablation/tierA_results.json'))
 T1 = {r['variant']: r for r in _R['test_set_1']['rows']}

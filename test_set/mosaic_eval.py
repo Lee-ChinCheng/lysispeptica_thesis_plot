@@ -1,10 +1,10 @@
 """Fairness-aware subgroup evaluation of LysisPeptica on Test Set 1,
 following Xie et al., Nucleic Acids Res 2026;54:gkag822 (MOSAIC), Eqs 34-37."""
-import json
+import json, os
 import numpy as np, pandas as pd
 from sklearn.metrics import matthews_corrcoef, balanced_accuracy_score, roc_auc_score
 
-ROOT = '/home/cclee/RDDL/lysispeptica_thesis_plot'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repository root, derived from this file's location
 B    = 20000
 RNG  = np.random.default_rng(20261123)
 
