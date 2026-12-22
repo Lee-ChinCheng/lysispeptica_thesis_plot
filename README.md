@@ -13,17 +13,7 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
 * plotted by ppt
 
 ---
-### thesis Fig.6 (v1)
-<p align="center">
-  <img src="./others/thesis_Fig-6.PNG" alt="thesis_Fig-6" width="878" height="503"/>
-</p>
-
-* main flowchart of LysisPeptica ensemble model 
-* img path: /others/thesis_Fig-6.PNG
-* plotted by Claude
-
----
-### thesis Fig.6 (v2)
+### thesis Fig.6
 <p align="center">
   <img src="./others/thesis_Fig-6v2.PNG" alt="thesis_Fig-6v2" width="878" height="443"/>
 </p>
@@ -32,8 +22,19 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
 * img path: /others/thesis_Fig-6v2.PNG
 * plotted by Claude
 
+---
+### thesis Fig.6 (old version)
+<p align="center">
+  <img src="./others/thesis_Fig-6.PNG" alt="thesis_Fig-6" width="878" height="503"/>
+</p>
+
+* main flowchart of LysisPeptica ensemble model 
+* img path: /others/thesis_Fig-6.PNG
+* plotted by Claude
+
 
 ---
+### thesis Fig.S2
 <p align="center">
   <img src="./test_set/ROC_plot/testsets_roc.png" alt="testsets_roc" width="450" height="438"/>
 </p>
@@ -170,26 +171,6 @@ Generating images for the LysisPeptica thesis, helping visualize concepts and re
 * Concentration-dependent predictions for the Test Set 2 peptides and their relation to the corresponding wet-lab measurements
 * img path: /others/thesis_Fig_S4.png
 * plotted by Claude
-
----
-
-<p align="center">
-  <img src="./t2_property/img_output/t2_ens.png" alt="t2_ens" width="550" height="454"/>
-</p>
-
-* test set 2 linegraph across different concentration level (1,2,4,8,16,32,64 µM)
-* img path: /t2_property/img_output/t2_ens.png
-* plotted by /t2_property/t2_linegraph.py
-
----
-
-<p align="center">
-  <img src="./t2_correlation/img_output/t2_corr_504.png" alt="t2_corr_504" width="450" height="466"/>
-</p>
-
-* test set 2 predicted score(0~1) vs actual hemolysis%
-* img path: /t2_correlation/img_output/t2_corr_504.png
-* plotted by /t2_correlation/corplot.py
 
 ---
 
