@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Supplementary items transcribed from thesis/supplementary_1123.pdf, plus the
+"""Supplementary items transcribed from thesis/supplementary_1124_v4_free_revised.docx, plus the
 ablation tables computed by tierA_ablation.py.  Used to embed the items that the
 reply letters cite, so a reviewer does not have to switch documents."""
 import json, os
@@ -55,7 +55,7 @@ TABLE_S4A = {
          'ensemble model on Test Set 1, with 95% class-stratified bootstrap confidence intervals '
          '(B = 20,000). Head and tail subgroups are marked H and T.'),
  'rows': [
-  ['Stratification', 'Subgroup', 'n', 'pos/neg', 'MCC', '95% CI', 'Balanced accuracy'],
+  ['Stratification', 'Subgroup', 'number', 'pos/neg', 'MCC', '95% CI', 'Balanced accuracy'],
   ['Overall', 'Test Set 1 (all samples)', '173', '82/91', '0.491', '[0.361, 0.619]', '0.746'],
   ['Similarity-cluster size', '0 training analogs (T)', '18', '6/12', '0.403',
    '[' + MINUS + '0.081, 0.791]', '0.708'],
@@ -90,7 +90,7 @@ TABLE_S5A = {
          'which a training sequence is found, with per-band MCC, 95% class-stratified bootstrap '
          'confidence intervals (B = 20,000), balanced accuracy and AUROC for the ensemble model.'),
  'rows': [
-  ['Highest identity to training set', 'n', 'pos/neg', 'MCC', '95% CI', 'Balanced accuracy', 'AUROC'],
+  ['Highest identity to training set', '#', 'pos/neg', 'MCC', '95% CI', 'Balanced accuracy', 'AUROC'],
   ['90% and above', '29', '16/13', '0.794', '[0.582, 1.000]', '0.899', '0.904'],
   ['80' + DASH + '90%', '50', '23/27', '0.597', '[0.359, 0.803]', '0.795', '0.911'],
   ['70' + DASH + '80%', '30', '15/15', '0.136', '[' + MINUS + '0.207, 0.484]', '0.567', '0.760'],
@@ -102,7 +102,7 @@ TABLE_S5B = {
          'sequences whose nearest training sequence exceeds the stated identity, with the '
          'independent wet-lab Test Set 2 given for comparison.'),
  'rows': [
-  ['Subset of Test Set 1', 'n', 'Accuracy', 'MCC', '95% CI', 'AUROC'],
+  ['Subset of Test Set 1', '#', 'Accuracy', 'MCC', '95% CI', 'AUROC'],
   ['All of Test Set 1', '173', '0.746', '0.491', '[0.361, 0.619]', '0.846'],
   ['Excluding analogs at 90% and above', '144', '0.715', '0.429', '[0.279, 0.570]', '0.832'],
   ['Excluding analogs at 80% and above', '94', '0.670', '0.344', '[0.152, 0.534]', '0.782'],
@@ -119,8 +119,8 @@ FIGURE_S1 = {
 
 # ------------------------------------------------------------- ablation tables
 LABEL = {
- 'M1 alone (PC6 + CNN k=6,4,3)':           'Model 1 alone (PC6 + CNN, k = 6,4,3)',
- 'M2 alone (PC6 + CNN k=7,5,3)':           'Model 2 alone (PC6 + CNN, k = 7,5,3)',
+ 'M1 alone (PC6 + CNN k=6,4,3)':           'Model 1 alone (PC6 + CNN, k = 6, 4, 3)',
+ 'M2 alone (PC6 + CNN k=7,5,3)':           'Model 2 alone (PC6 + CNN, k = 7, 5, 3)',
  'M3 alone (PepBERT + MLP)':               'Model 3 alone (PepBERT + MLP)',
  'M4 alone (PepBERT + channel attention)': 'Model 4 alone (PepBERT + channel attention)',
  'PC6 representation only (M1+M2)':        'PC6 representation only (Models 1 + 2)',
@@ -193,7 +193,7 @@ TABLE_S7 = {'cap': ('Supplementary Table S7. Paired bootstrap contrasts between 
 TABLE_S8 = {'cap': ('Supplementary Table S8. Worst-case performance across the two test sets '
                     '(the lower of the two values).'), 'rows': table_S8()}
 
-# full captions as printed in supplementary_1123.pdf, plus the panel sub-headers
+# full captions as printed in the supplementary file, plus the panel sub-headers
 TABLE_S4_CAP = ('Supplementary Table S4. Subgroup-stratified performance of LysisPeptica on Test Set 1. '
     '(A) Per-subgroup Matthews correlation coefficient (MCC) of the ensemble model with 95% '
     'class-stratified bootstrap confidence intervals (B = 20,000), for three stratifications of '

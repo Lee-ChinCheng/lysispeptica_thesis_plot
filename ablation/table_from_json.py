@@ -12,7 +12,7 @@ emitted by this module.
 
 verify() re-checks every generated cell against the literal rows kept in
 supp_content.py -- i.e. against the text that was actually typeset into
-thesis/supplementary_1123_v2.docx -- so a divergence can never slip into the
+thesis/supplementary_1124_v4_free_revised.docx -- so a divergence can never slip into the
 README unnoticed.  Run `python ablation/table_from_json.py` for that check.
 """
 import json, os
@@ -72,7 +72,7 @@ def _ci(lo, hi):
 def table_S4A():
     """(A) Per-subgroup MCC of the ensemble, with 95% bootstrap CIs."""
     o = _M['overall'][ENS]
-    rows = [['Stratification', 'Subgroup', 'n', 'pos/neg', 'MCC', '95% CI',
+    rows = [['Stratification', 'Subgroup', 'number', 'pos/neg', 'MCC', '95% CI',
              'Balanced accuracy'],
             ['Overall', 'Test Set 1 (all samples)', '173', '82/91',
              _f(o['mcc']), _ci(*o['ci']), _f(o['bacc'])]]
@@ -108,7 +108,7 @@ def table_S4B():
 
 def table_S5A():
     """(A) Test Set 1 split by highest CD-HIT-2D identity to the training set."""
-    rows = [['Highest identity to training set', 'n', 'pos/neg', 'MCC', '95% CI',
+    rows = [['Highest identity to training set', '#', 'pos/neg', 'MCC', '95% CI',
              'Balanced accuracy', 'AUROC']]
     for r in _H['panelA_by_band']:
         rows.append([BANDLABEL[r['subset']], str(r['n']), '%d/%d' % (r['pos'], r['neg']),
@@ -118,7 +118,7 @@ def table_S5A():
 
 def table_S5B():
     """(B) The same metrics after cumulatively excluding close analogs."""
-    rows = [['Subset of Test Set 1', 'n', 'Accuracy', 'MCC', '95% CI', 'AUROC']]
+    rows = [['Subset of Test Set 1', '#', 'Accuracy', 'MCC', '95% CI', 'AUROC']]
     for r in _H['panelB_cumulative_exclusion']:
         rows.append([EXCLLABEL[r['subset']], str(r['n']), _f(r['acc']), _f(r['mcc']),
                      _ci(*r['ci']), _f(r['auroc'])])
