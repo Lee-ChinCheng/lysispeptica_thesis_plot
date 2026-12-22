@@ -1,4 +1,4 @@
-name: test310
+name: py310
 channels:
   - defaults
 channel_priority: strict
